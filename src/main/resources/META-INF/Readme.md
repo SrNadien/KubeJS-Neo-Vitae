@@ -20,8 +20,9 @@ Full function signatures, field descriptions and examples are in the wiki: [LINK
 
 Requirements
 
-- NeoVitae
-- KubeJS
+- Minecraft 26.1.2 (NeoForge)
+- NeoVitae 1.1.15 or newer
+- KubeJS 8.0.4 or newer
 
 Installation
 
@@ -31,4 +32,4 @@ Installation
 
 Notes
 
-input_fluid / output_fluid for the Athanor are not yet implemented in this schema.
+input_fluid / output_fluid / spiritus_costs for the Athanor are not yet implemented in this schema.
